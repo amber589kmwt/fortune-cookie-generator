@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang=en>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortune Cookie Generator</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <main>
+        <label class="switch">
+          <input type="checkbox" id="nightToggle">
+          <span class="slider"></span>
+        </label>
+      <h2>~<strong>Fortune Cookie Generator</strong>~</h2>
+      <hr>
+      <section>
+      <p id="fortune">Click the <em>cookie</em> to see your fortune!</p>
+      </section>
+      <section>
+      <button id="cookieBtn"><strong>Open Cookie</strong></button>
+      </section>
+      <section>
+      <p>You've opened <span id="count">0</span> fortune cookies. wow.</p>
+      </section>
+      <section>
+        <div id="badges">
+          <h3>-Your Badges-</h3>
+          <ul id="badgeList"></ul>
+        </div>
+      </section>
+      <section>
+        <button id="resetBtn">Reset Button, are you sure?</button>
+      </section>
+     </main>
+  <footer>
+    <hr>
+    <p class="footer">-   No Copyright | Contact Us | Donate Today   -</p>
+  </footer>
+  <div id="toast-container"></div>
+  </div>
+  <script src="script.js"></script>
+ </body>
+</html>
